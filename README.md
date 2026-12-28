@@ -12,7 +12,11 @@ I am also interested in the following two questions: How can we facilitate the p
 
 ### [Mimic](https://jr.mitou.org/projects/2024/mimic)
 
-[![Mimic showing an interactive transcript and audio playback controls](https://jr.mitou.org/assets/img/projects/2024/mimic.webp)](https://jr.mitou.org/projects/2024/mimic)
+<p align="center">
+  <a href="https://jr.mitou.org/projects/2024/mimic">
+    <img src="https://jr.mitou.org/assets/img/projects/2024/mimic.webp" width="65%" alt="Mimic showing an interactive transcript and audio playback controls">
+  </a>
+</p>
 
 Mimic is an English learning application designed to help learners improve their listening and speaking skills through imitation. It allows learners to interact with automatically generated transcripts, play back specific portions of an audio recording, and compare their own pronunciation with the original.
 
@@ -22,15 +26,27 @@ This project was selected for the MITOU Junior Program in 2024, through which I 
 
 ### [Syntablo](https://syntablo.hirodevs.com)
 
-[![Syntablo's word palette, sentence builder, and AI tutor](assets/syntablo.webp)](https://syntablo.hirodevs.com)
+<p align="center">
+  <a href="https://syntablo.hirodevs.com">
+    <img src="assets/syntablo.webp" width="75%" alt="Syntablo's word palette, sentence builder, and AI tutor">
+  </a>
+</p>
 
 Syntablo is a block-based English sentence builder designed to help learners develop an intuitive understanding of English grammar. Learners can construct sentences by combining word blocks and receive immediate grammatical feedback.
 
 The underlying grammar engine is inspired by Head-driven Phrase Structure Grammar (HPSG) and uses feature structure unification to determine whether linguistic units can be combined.
 
-[![Which book did she read?](assets/which-book.png)](https://syntablo.hirodevs.com)
+<p align="center">
+  <a href="https://syntablo.hirodevs.com">
+    <img src="assets/which-book.png" width="55%" alt="Which book did she read?">
+  </a>
+</p>
 
-[![I think that she is happy.](assets/i-think.png)](https://syntablo.hirodevs.com)
+<p align="center">
+  <a href="https://syntablo.hirodevs.com">
+    <img src="assets/i-think.png" width="55%" alt="I think that she is happy.">
+  </a>
+</p>
 
 [Website](https://syntablo.hirodevs.com) · [GitHub](https://github.com/Hiro-824/sentence-builder-v3)
 
