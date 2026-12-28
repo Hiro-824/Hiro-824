@@ -1,7 +1,3 @@
-# Masahiro Hazutani（筈谷将大）
-
-📧 [ma8950246@gmail.com](mailto:ma8950246@gmail.com)
-
 ## About Me
 
 Hello! My name is Masahiro Hazutani. I am a high school student interested in linguistics, cognitive science, and computational modeling. I would like to learn how we can build computational models of human cognitive abilities, especially linguistic ability, to explore how we acquire, retain, and retrieve knowledge of language and other domains.
@@ -10,10 +6,7 @@ I got completely absorbed in learning English when I was in junior high school. 
 
 Now, I frame SLA as the acquisition of a specific type of knowledge and view syntax as a major part of that knowledge, leading me to ask how we acquire, retain, and retrieve knowledge of language.
 
-I am also interested in the following two questions:
-
-- How can we facilitate the process of acquiring linguistic knowledge?
-- How is linguistic knowledge related to other domains of knowledge?
+I am also interested in the following two questions: How can we facilitate the process of acquiring linguistic knowledge? How is linguistic knowledge related to other domains of knowledge?
 
 ## Projects
 
