@@ -1,4 +1,4 @@
-## About Me
+## About
 
 Hi there👋 My name is Masahiro Hazutani. I am a high school student from Japan interested in linguistics, cognitive science, and computational modeling. I would like to learn how we can build computational models of human cognitive abilities, especially linguistic ability, to explore how we acquire, retain, and retrieve knowledge of language and other domains.
 
