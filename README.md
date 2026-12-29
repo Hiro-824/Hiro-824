@@ -34,7 +34,7 @@ The underlying grammar engine is inspired by Head-driven Phrase Structure Gramma
   </a>
 </p>
 
-[Website](https://syntablo.hirodevs.com) · [GitHub](https://github.com/Hiro-824/sentence-builder-v3)
+[Website](https://syntablo.hirodevs.com) · [GitHub](https://github.com/Hiro-824/syntablo)
 
 ### [Mimic](https://jr.mitou.org/projects/2024/mimic)
 
