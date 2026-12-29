@@ -4,7 +4,7 @@ Hi there👋 My name is Masahiro Hazutani. I am a high school student from Japan
 
 I got completely absorbed in learning English when I was in junior high school. I really loved the process of learning new rules to be able to express more complex ideas in a foreign language. Then, I developed two main interests: syntax and second language acquisition (SLA). These two came together when I developed [Syntablo](https://syntablo.hirodevs.com), a block-based English sentence builder for intuitive grammar learning (SLA) powered by an HPSG-like, unification-based grammar validator (syntax).
 
-Now, I frame SLA as the acquisition of a specific type of knowledge and view syntax as a major part of that knowledge, leading me to ask how we acquire, retain, and retrieve knowledge of language.
+Now, I frame language acquisition as the acquisition of a specific type of knowledge and view syntax as a major part of that knowledge, leading me to ask how we acquire, retain, and retrieve knowledge of language.
 
 I am also interested in the following two questions: How can we facilitate the process of acquiring linguistic knowledge? How is linguistic knowledge related to other domains of knowledge?
 
