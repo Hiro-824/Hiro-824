@@ -1,6 +1,6 @@
 ## About Me
 
-Hi there👋 My name is Masahiro Hazutani. I am a high school student interested in linguistics, cognitive science, and computational modeling. I would like to learn how we can build computational models of human cognitive abilities, especially linguistic ability, to explore how we acquire, retain, and retrieve knowledge of language and other domains.
+Hi there👋 My name is Masahiro Hazutani. I am a high school student from Japan interested in linguistics, cognitive science, and computational modeling. I would like to learn how we can build computational models of human cognitive abilities, especially linguistic ability, to explore how we acquire, retain, and retrieve knowledge of language and other domains.
 
 I got completely absorbed in learning English when I was in junior high school. I really loved the process of learning new rules to be able to express more complex ideas in a foreign language. Then, I developed two main interests: syntax and second language acquisition (SLA). These two came together when I developed [Syntablo](https://syntablo.hirodevs.com), a block-based English sentence builder for intuitive grammar learning (SLA) powered by an HPSG-like, unification-based grammar validator (syntax).
 
